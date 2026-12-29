@@ -1,12 +1,12 @@
 {
-  "cash_brl": 996.3297024896439,
-  "btc_qty": 0.0,
-  "entry_brl": 0.0,
-  "buy_cost_brl": 0.0,
-  "stop_brl": 0.0,
-  "target_brl": 0.0,
-  "entry_time_utc": null,
-  "last_processed_bar": "2026-12-28T12:00:00+00:00",
+  "cash_brl": 797.0637619917151,
+  "btc_qty": 0.0007169065992496103,
+  "entry_brl": 277674.768,
+  "buy_cost_brl": 199.2659404979288,
+  "stop_brl": 269344.52495999995,
+  "target_brl": 294335.25408,
+  "entry_time_utc": "2026-12-29T02:25:18.270600+00:00",
+  "last_processed_bar": "2026-12-28T20:00:00+00:00",
   "peak_equity_brl": 1007.156701248384,
   "halted": false,
   "daily_realized_brl": {
@@ -22,7 +22,7 @@
       "reason": "trend_exit"
     }
   ],
-  "checks": 287,
+  "checks": 288,
   "equity_history": [
     {
       "time": "2026-10-10T12:57:24.941323+00:00",
@@ -1403,11 +1403,16 @@
       "time": "2026-12-28T19:04:23.963953+00:00",
       "equity_brl": 996.3297,
       "bar": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "time": "2026-12-29T02:25:18.270600+00:00",
+      "equity_brl": 995.7328,
+      "bar": "2026-12-28T20:00:00+00:00"
     }
   ],
   "strategy": "v4",
   "started_utc": "2026-10-10T12:33:22.841926+00:00",
-  "last_check_utc": "2026-12-28T19:04:23.963953+00:00",
-  "last_price_brl": 275473.0,
-  "equity_brl": 996.3297
+  "last_check_utc": "2026-12-29T02:25:18.270600+00:00",
+  "last_price_brl": 277536.0,
+  "equity_brl": 995.7328
 }
