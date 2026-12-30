@@ -6,7 +6,7 @@
   "stop_brl": 0.0,
   "target_brl": 0.0,
   "entry_time_utc": null,
-  "last_processed_bar": "2026-12-30T00:00:00+00:00",
+  "last_processed_bar": "2026-12-30T12:00:00+00:00",
   "peak_equity_brl": 1007.156701248384,
   "halted": false,
   "daily_realized_brl": {
@@ -31,7 +31,7 @@
       "reason": "trend_exit"
     }
   ],
-  "checks": 298,
+  "checks": 299,
   "equity_history": [
     {
       "time": "2026-10-10T05:58:30.629885+00:00",
@@ -1442,10 +1442,15 @@
       "time": "2026-12-30T07:55:50.463749+00:00",
       "equity_brl": 991.9045,
       "bar": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "time": "2026-12-30T16:08:18.855275+00:00",
+      "equity_brl": 991.9045,
+      "bar": "2026-12-30T12:00:00+00:00"
     }
   ],
-  "last_check_utc": "2026-12-30T07:55:50.463749+00:00",
-  "last_price_brl": 276303.0,
+  "last_check_utc": "2026-12-30T16:08:18.855275+00:00",
+  "last_price_brl": 278000.0,
   "equity_brl": 991.9045,
   "strategy": "v4",
   "started_utc": "2026-10-10T12:33:22.832769+00:00"
